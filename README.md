@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/mainframe.png" alt="Megabyte Mainframe AI" width="100%">
+<img src="images/AIEMME.png" alt="Megabyte Mainframe AI" width="100%">
 
 # MEGABYTE MAINFRAME AI
 
@@ -11,6 +11,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![esbuild](https://img.shields.io/badge/esbuild-FFCF00?logo=esbuild&logoColor=black)
 
 **Bridging the gap between software development and visual design.**
 
@@ -73,6 +74,24 @@ Present proposed interface improvements directly within Visual Studio Code throu
 
 Allow developers to review recommendations and proposed changes before applying them to their projects.
 
+## Design Knowledge and Research
+
+The design intelligence engine will explore established principles from user experience research, human-computer interaction, accessibility standards, and modern interface design practices.
+
+Potential areas of research include:
+
+- Nielsen's usability heuristics
+- Web Content Accessibility Guidelines (WCAG)
+- Gestalt principles of visual perception
+- Human-computer interaction
+- Responsive design patterns
+- Visual hierarchy
+- Information architecture
+- Color theory
+- Interaction design
+
+These principles will serve as a foundation for contextual design recommendations rather than rigid design requirements.
+
 ## Technology Stack
 
 | Technology | Purpose |
@@ -93,6 +112,7 @@ flowchart TD
     A[Project Source Code] --> B[Code Analysis Engine]
     B --> C[Component Recognition]
     C --> D[Design Intelligence Engine]
+    K[UI UX Design Knowledge] --> D
     D --> E[UI and UX Evaluation]
     D --> F[Creative Recommendations]
     D --> G[Alternative Designs]
@@ -124,14 +144,17 @@ flowchart TD
 - [ ] HTML and CSS analysis
 - [ ] Layout structure recognition
 - [ ] Framework detection
+- [ ] Component relationship mapping
 
 ### Phase 03 — Design Intelligence
 
 - [ ] UI/UX evaluation
+- [ ] Design knowledge integration
 - [ ] Design recommendation engine
 - [ ] Accessibility analysis
 - [ ] Color and typography evaluation
 - [ ] Creative feature suggestions
+- [ ] Context-aware recommendations
 
 ### Phase 04 — Visual Development
 
@@ -140,6 +163,7 @@ flowchart TD
 - [ ] Side-by-side design comparisons
 - [ ] Responsive interface previews
 - [ ] Source code change previews
+- [ ] Optional design implementation
 
 ### Phase 05 — Distribution
 
@@ -169,6 +193,18 @@ code .
 
 Press `F5` inside Visual Studio Code to launch the Extension Development Host.
 
+## Privacy and Security
+
+The project aims to prioritize developer control, source code privacy, and transparent processing.
+
+Planned safeguards include:
+
+- Secure API credential storage
+- User-controlled source code analysis
+- Explicit approval before modifying project files
+- Transparent external AI service integration
+- Local processing where technically feasible
+
 ## Project Philosophy
 
 Software should not be limited by a developer's ability to visualize its potential.
@@ -179,5 +215,37 @@ Megabyte Mainframe AI is built around the idea that intelligent development tool
 
 ## Project Status
 
-Megabyte Mainframe AI is currently in early-stage development. Features, architecture, and implementation details may change as the project evolves.
+Megabyte Mainframe AI is currently in early-stage development.
 
+Features, architecture, and implementation details may change as the project evolves.
+
+## License
+
+Licensing information will be established during development.
+
+## Keywords
+
+`Artificial Intelligence`
+`Software Engineering`
+`TypeScript`
+`Visual Studio Code`
+`UI/UX`
+`Web Development`
+`Design Intelligence`
+`Developer Tools`
+`Code Analysis`
+`Human-Computer Interaction`
+`Generative AI`
+`Visual Development`
+
+---
+
+<div align="center">
+
+### MEGABYTE MAINFRAME AI
+
+**Engineering Beyond the Code.**
+
+Copyright © 2026 MegaByteMainframe.
+
+</div>
